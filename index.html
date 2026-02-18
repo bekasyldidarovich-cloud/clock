@@ -1,0 +1,56 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body class="day">
+    <div class="main-container">
+      <div class="quote-container" id="quote-area">
+        <div class="quote-content">
+          <p id="quote-text">
+            "The science of operations, as derived from mathematics more
+            especially..."
+          </p>
+          <cite id="quote-author">Ada Lovelace</cite>
+        </div>
+      </div>
+      <div class="time-section">
+        <div class="greeting-box">
+          <span id="greeting-icon">🌞</span>
+          <h4 id="greeting-text">GOOD MORNING, IT'S CURRENTLY</h4>
+        </div>
+        <div class="clock-box">
+          <h1 id="time">00:00</h1>
+          <span id="abbr">UTC</span>
+        </div>
+        <h2 id="city-country">FETCHING LOCATION...</h2>
+
+        <button id="expand-btn">
+          <span id="btn-text">MORE</span>
+        </button>
+      </div>
+    </div>
+    <div class="details-hidden" id="details-panel">
+      <div class="details-grid">
+        <div class="details-item">
+          <label>CURRENT TIMEZONE</label>
+          <h3 id="timezone-val">---</h3>
+        </div>
+        <div class="detail-item">
+          <label>DAY OF THE WEEK</label>
+          <h3 id="day-week-val">---</h3>
+        </div>
+        <div class="detail-item">
+          <label>WEEK NUMBER</label>
+          <h3 id="week-num-val">---</h3>
+        </div>
+      </div>
+    </div>
+    <script src="script.js">
+    </script>
+  </body>
+</html>
